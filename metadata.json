@@ -1,0 +1,6 @@
+{
+  "name": "Budget Tracker",
+  "description": "A high-fidelity expense and savings tracker with simulation-based automated bank syncing and intuitive monthly budget visualizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
